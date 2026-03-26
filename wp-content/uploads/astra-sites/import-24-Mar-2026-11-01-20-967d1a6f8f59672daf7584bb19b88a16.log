@@ -1,0 +1,470 @@
+
+[23:30:20 UTC] [SUCCESS] {"required_plugins":{"active":[{"slug":"elementor","init":"elementor\/elementor.php","name":"Elementor"},{"slug":"header-footer-elementor","init":"header-footer-elementor\/header-footer-elementor.php","name":"Ultimate Addons for Elementor Lite"},{"slug":"sureforms","init":"sureforms\/sureforms.php","name":"SureForms"}],"inactive":[],"notinstalled":[{"slug":"wpforms-lite","init":"wpforms-lite\/wpforms.php","name":"WPForms Lite","action":"http:\/\/localhost\/wordpress\/wp-admin\/update.php?action=install-plugin&plugin=wpforms-lite&_wpnonce=781b8bb03d"}]},"third_party_required_plugins":[],"update_avilable_plugins":[],"incompatible_plugins":[],"error":false} | Context: {"required_plugins":{"active":[{"slug":"elementor","init":"elementor\/elementor.php","name":"Elementor"},{"slug":"header-footer-elementor","init":"header-footer-elementor\/header-footer-elementor.php","name":"Ultimate Addons for Elementor Lite"},{"slug":"sureforms","init":"sureforms\/sureforms.php","name":"SureForms"}],"inactive":[],"notinstalled":[{"slug":"wpforms-lite","init":"wpforms-lite\/wpforms.php","name":"WPForms Lite","action":"http:\/\/localhost\/wordpress\/wp-admin\/update.php?action=install-plugin&plugin=wpforms-lite&_wpnonce=781b8bb03d"}]},"third_party_required_plugins":[],"update_avilable_plugins":[],"incompatible_plugins":[],"error":false}
+[23:30:21 UTC] [SUCCESS] {"permissions":{"is_readable":true,"is_writable":true,"is_wp_filesystem":true},"directory":"C:\\xampp\\htdocs\\wordpress\/wp-content\/uploads"} | Context: {"permissions":{"is_readable":true,"is_writable":true,"is_wp_filesystem":true},"directory":"C:\\xampp\\htdocs\\wordpress\/wp-content\/uploads"}
+[23:31:01 UTC] [SUCCESS] {"required_plugins":{"active":[{"slug":"elementor","init":"elementor\/elementor.php","name":"Elementor"},{"slug":"sureforms","init":"sureforms\/sureforms.php","name":"SureForms"},{"slug":"header-footer-elementor","init":"header-footer-elementor\/header-footer-elementor.php","name":"Ultimate Addons for Elementor Lite"}],"inactive":[],"notinstalled":[{"slug":"astra-addon","init":"astra-addon\/astra-addon.php","name":"Astra Pro","action":"http:\/\/localhost\/wordpress\/wp-admin\/update.php?action=install-plugin&plugin=astra-addon&_wpnonce=864a1423ea"},{"slug":"ultimate-elementor","init":"ultimate-elementor\/ultimate-elementor.php","name":"Ultimate Addons for Elementor Pro","action":"http:\/\/localhost\/wordpress\/wp-admin\/update.php?action=install-plugin&plugin=ultimate-elementor&_wpnonce=65d2209b12"},{"slug":"variation-swatches-woo","init":"variation-swatches-woo\/variation-swatches-woo.php","name":"Variation Swatches for WooCommerce","action":"http:\/\/localhost\/wordpress\/wp-admin\/update.php?action=install-plugin&plugin=variation-swatches-woo&_wpnonce=16eab45cc7"},{"slug":"woocommerce","init":"woocommerce\/woocommerce.php","name":"WooCommerce","action":"http:\/\/localhost\/wordpress\/wp-admin\/update.php?action=install-plugin&plugin=woocommerce&_wpnonce=8a170ba987"},{"slug":"woo-cart-abandonment-recovery","init":"woo-cart-abandonment-recovery\/woo-cart-abandonment-recovery.php","name":"WooCommerce Cart Abandonment Recovery","action":"http:\/\/localhost\/wordpress\/wp-admin\/update.php?action=install-plugin&plugin=woo-cart-abandonment-recovery&_wpnonce=88e9719647"}]},"third_party_required_plugins":[],"update_avilable_plugins":[],"incompatible_plugins":[],"error":false} | Context: {"required_plugins":{"active":[{"slug":"elementor","init":"elementor\/elementor.php","name":"Elementor"},{"slug":"sureforms","init":"sureforms\/sureforms.php","name":"SureForms"},{"slug":"header-footer-elementor","init":"header-footer-elementor\/header-footer-elementor.php","name":"Ultimate Addons for Elementor Lite"}],"inactive":[],"notinstalled":[{"slug":"astra-addon","init":"astra-addon\/astra-addon.php","name":"Astra Pro","action":"http:\/\/localhost\/wordpress\/wp-admin\/update.php?action=install-plugin&plugin=astra-addon&_wpnonce=864a1423ea"},{"slug":"ultimate-elementor","init":"ultimate-elementor\/ultimate-elementor.php","name":"Ultimate Addons for Elementor Pro","action":"http:\/\/localhost\/wordpress\/wp-admin\/update.php?action=install-plugin&plugin=ultimate-elementor&_wpnonce=65d2209b12"},{"slug":"variation-swatches-woo","init":"variation-swatches-woo\/variation-swatches-woo.php","name":"Variation Swatches for WooCommerce","action":"http:\/\/localhost\/wordpress\/wp-admin\/update.php?action=install-plugin&plugin=variation-swatches-woo&_wpnonce=16eab45cc7"},{"slug":"woocommerce","init":"woocommerce\/woocommerce.php","name":"WooCommerce","action":"http:\/\/localhost\/wordpress\/wp-admin\/update.php?action=install-plugin&plugin=woocommerce&_wpnonce=8a170ba987"},{"slug":"woo-cart-abandonment-recovery","init":"woo-cart-abandonment-recovery\/woo-cart-abandonment-recovery.php","name":"WooCommerce Cart Abandonment Recovery","action":"http:\/\/localhost\/wordpress\/wp-admin\/update.php?action=install-plugin&plugin=woo-cart-abandonment-recovery&_wpnonce=88e9719647"}]},"third_party_required_plugins":[],"update_avilable_plugins":[],"incompatible_plugins":[],"error":false}
+[23:31:02 UTC] [SUCCESS] {"permissions":{"is_readable":true,"is_writable":true,"is_wp_filesystem":true},"directory":"C:\\xampp\\htdocs\\wordpress\/wp-content\/uploads"} | Context: {"permissions":{"is_readable":true,"is_writable":true,"is_wp_filesystem":true},"directory":"C:\\xampp\\htdocs\\wordpress\/wp-content\/uploads"}
+[23:32:07 UTC] [SUCCESS] {"required_plugins":{"active":[{"slug":"elementor","init":"elementor\/elementor.php","name":"Elementor"},{"slug":"header-footer-elementor","init":"header-footer-elementor\/header-footer-elementor.php","name":"Ultimate Addons for Elementor Lite"},{"slug":"sureforms","init":"sureforms\/sureforms.php","name":"SureForms"}],"inactive":[],"notinstalled":[{"slug":"wpforms-lite","init":"wpforms-lite\/wpforms.php","name":"WPForms Lite","action":"http:\/\/localhost\/wordpress\/wp-admin\/update.php?action=install-plugin&plugin=wpforms-lite&_wpnonce=781b8bb03d"}]},"third_party_required_plugins":[],"update_avilable_plugins":[],"incompatible_plugins":[],"error":false} | Context: {"required_plugins":{"active":[{"slug":"elementor","init":"elementor\/elementor.php","name":"Elementor"},{"slug":"header-footer-elementor","init":"header-footer-elementor\/header-footer-elementor.php","name":"Ultimate Addons for Elementor Lite"},{"slug":"sureforms","init":"sureforms\/sureforms.php","name":"SureForms"}],"inactive":[],"notinstalled":[{"slug":"wpforms-lite","init":"wpforms-lite\/wpforms.php","name":"WPForms Lite","action":"http:\/\/localhost\/wordpress\/wp-admin\/update.php?action=install-plugin&plugin=wpforms-lite&_wpnonce=781b8bb03d"}]},"third_party_required_plugins":[],"update_avilable_plugins":[],"incompatible_plugins":[],"error":false}
+[23:32:08 UTC] [SUCCESS] {"permissions":{"is_readable":true,"is_writable":true,"is_wp_filesystem":true},"directory":"C:\\xampp\\htdocs\\wordpress\/wp-content\/uploads"} | Context: {"permissions":{"is_readable":true,"is_writable":true,"is_wp_filesystem":true},"directory":"C:\\xampp\\htdocs\\wordpress\/wp-content\/uploads"}
+[23:32:24 UTC] [SUCCESS] {"required_plugins":{"active":[{"slug":"elementor","init":"elementor\/elementor.php","name":"Elementor"},{"slug":"header-footer-elementor","init":"header-footer-elementor\/header-footer-elementor.php","name":"Ultimate Addons for Elementor Lite"},{"slug":"sureforms","init":"sureforms\/sureforms.php","name":"SureForms"}],"inactive":[],"notinstalled":[{"slug":"wpforms-lite","init":"wpforms-lite\/wpforms.php","name":"WPForms Lite","action":"http:\/\/localhost\/wordpress\/wp-admin\/update.php?action=install-plugin&plugin=wpforms-lite&_wpnonce=781b8bb03d"}]},"third_party_required_plugins":[],"update_avilable_plugins":[],"incompatible_plugins":[],"error":false} | Context: {"required_plugins":{"active":[{"slug":"elementor","init":"elementor\/elementor.php","name":"Elementor"},{"slug":"header-footer-elementor","init":"header-footer-elementor\/header-footer-elementor.php","name":"Ultimate Addons for Elementor Lite"},{"slug":"sureforms","init":"sureforms\/sureforms.php","name":"SureForms"}],"inactive":[],"notinstalled":[{"slug":"wpforms-lite","init":"wpforms-lite\/wpforms.php","name":"WPForms Lite","action":"http:\/\/localhost\/wordpress\/wp-admin\/update.php?action=install-plugin&plugin=wpforms-lite&_wpnonce=781b8bb03d"}]},"third_party_required_plugins":[],"update_avilable_plugins":[],"incompatible_plugins":[],"error":false}
+[23:32:24 UTC] [SUCCESS] {"permissions":{"is_readable":true,"is_writable":true,"is_wp_filesystem":true},"directory":"C:\\xampp\\htdocs\\wordpress\/wp-content\/uploads"} | Context: {"permissions":{"is_readable":true,"is_writable":true,"is_wp_filesystem":true},"directory":"C:\\xampp\\htdocs\\wordpress\/wp-content\/uploads"}
+[23:32:48 UTC] [SUCCESS] {"required_plugins":{"active":[{"slug":"elementor","init":"elementor\/elementor.php","name":"Elementor"},{"slug":"latepoint","init":"latepoint\/latepoint.php","name":"LatePoint"}],"inactive":[],"notinstalled":[{"slug":"wpforms-lite","init":"wpforms-lite\/wpforms.php","name":"WPForms Lite","action":"http:\/\/localhost\/wordpress\/wp-admin\/update.php?action=install-plugin&plugin=wpforms-lite&_wpnonce=781b8bb03d"}]},"third_party_required_plugins":[],"update_avilable_plugins":[],"incompatible_plugins":[],"error":false} | Context: {"required_plugins":{"active":[{"slug":"elementor","init":"elementor\/elementor.php","name":"Elementor"},{"slug":"latepoint","init":"latepoint\/latepoint.php","name":"LatePoint"}],"inactive":[],"notinstalled":[{"slug":"wpforms-lite","init":"wpforms-lite\/wpforms.php","name":"WPForms Lite","action":"http:\/\/localhost\/wordpress\/wp-admin\/update.php?action=install-plugin&plugin=wpforms-lite&_wpnonce=781b8bb03d"}]},"third_party_required_plugins":[],"update_avilable_plugins":[],"incompatible_plugins":[],"error":false}
+[23:32:49 UTC] [SUCCESS] {"permissions":{"is_readable":true,"is_writable":true,"is_wp_filesystem":true},"directory":"C:\\xampp\\htdocs\\wordpress\/wp-content\/uploads"} | Context: {"permissions":{"is_readable":true,"is_writable":true,"is_wp_filesystem":true},"directory":"C:\\xampp\\htdocs\\wordpress\/wp-content\/uploads"}
+[23:33:18 UTC] [SUCCESS] {"required_plugins":{"active":[{"slug":"elementor","init":"elementor\/elementor.php","name":"Elementor"},{"slug":"sureforms","init":"sureforms\/sureforms.php","name":"SureForms"},{"slug":"header-footer-elementor","init":"header-footer-elementor\/header-footer-elementor.php","name":"Ultimate Addons for Elementor Lite"}],"inactive":[],"notinstalled":[]},"third_party_required_plugins":[],"update_avilable_plugins":[],"incompatible_plugins":[],"error":false} | Context: {"required_plugins":{"active":[{"slug":"elementor","init":"elementor\/elementor.php","name":"Elementor"},{"slug":"sureforms","init":"sureforms\/sureforms.php","name":"SureForms"},{"slug":"header-footer-elementor","init":"header-footer-elementor\/header-footer-elementor.php","name":"Ultimate Addons for Elementor Lite"}],"inactive":[],"notinstalled":[]},"third_party_required_plugins":[],"update_avilable_plugins":[],"incompatible_plugins":[],"error":false}
+[23:33:19 UTC] [SUCCESS] {"permissions":{"is_readable":true,"is_writable":true,"is_wp_filesystem":true},"directory":"C:\\xampp\\htdocs\\wordpress\/wp-content\/uploads"} | Context: {"permissions":{"is_readable":true,"is_writable":true,"is_wp_filesystem":true},"directory":"C:\\xampp\\htdocs\\wordpress\/wp-content\/uploads"}
+[23:34:06 UTC] [SUCCESS] {"required_plugins":{"active":[{"slug":"elementor","init":"elementor\/elementor.php","name":"Elementor"},{"slug":"latepoint","init":"latepoint\/latepoint.php","name":"LatePoint"}],"inactive":[],"notinstalled":[{"slug":"wpforms-lite","init":"wpforms-lite\/wpforms.php","name":"WPForms Lite","action":"http:\/\/localhost\/wordpress\/wp-admin\/update.php?action=install-plugin&plugin=wpforms-lite&_wpnonce=781b8bb03d"}]},"third_party_required_plugins":[],"update_avilable_plugins":[],"incompatible_plugins":[],"error":false} | Context: {"required_plugins":{"active":[{"slug":"elementor","init":"elementor\/elementor.php","name":"Elementor"},{"slug":"latepoint","init":"latepoint\/latepoint.php","name":"LatePoint"}],"inactive":[],"notinstalled":[{"slug":"wpforms-lite","init":"wpforms-lite\/wpforms.php","name":"WPForms Lite","action":"http:\/\/localhost\/wordpress\/wp-admin\/update.php?action=install-plugin&plugin=wpforms-lite&_wpnonce=781b8bb03d"}]},"third_party_required_plugins":[],"update_avilable_plugins":[],"incompatible_plugins":[],"error":false}
+[23:34:07 UTC] [SUCCESS] {"permissions":{"is_readable":true,"is_writable":true,"is_wp_filesystem":true},"directory":"C:\\xampp\\htdocs\\wordpress\/wp-content\/uploads"} | Context: {"permissions":{"is_readable":true,"is_writable":true,"is_wp_filesystem":true},"directory":"C:\\xampp\\htdocs\\wordpress\/wp-content\/uploads"}
+[23:34:30 UTC] [SUCCESS] {"required_plugins":{"active":[{"slug":"elementor","init":"elementor\/elementor.php","name":"Elementor"},{"slug":"latepoint","init":"latepoint\/latepoint.php","name":"LatePoint"},{"name":"SureRank","slug":"surerank","init":"surerank\/surerank.php"}],"inactive":[],"notinstalled":[{"slug":"wpforms-lite","init":"wpforms-lite\/wpforms.php","name":"WPForms Lite","action":"http:\/\/localhost\/wordpress\/wp-admin\/update.php?action=install-plugin&plugin=wpforms-lite&_wpnonce=781b8bb03d"}]},"third_party_required_plugins":[],"update_avilable_plugins":[],"incompatible_plugins":[],"error":false} | Context: {"required_plugins":{"active":[{"slug":"elementor","init":"elementor\/elementor.php","name":"Elementor"},{"slug":"latepoint","init":"latepoint\/latepoint.php","name":"LatePoint"},{"name":"SureRank","slug":"surerank","init":"surerank\/surerank.php"}],"inactive":[],"notinstalled":[{"slug":"wpforms-lite","init":"wpforms-lite\/wpforms.php","name":"WPForms Lite","action":"http:\/\/localhost\/wordpress\/wp-admin\/update.php?action=install-plugin&plugin=wpforms-lite&_wpnonce=781b8bb03d"}]},"third_party_required_plugins":[],"update_avilable_plugins":[],"incompatible_plugins":[],"error":false}
+[23:34:33 UTC] [INFO] Starting import process | Context: {"template_type":"classic","uuid":""}
+[23:34:33 UTC] [INFO] Started Import Process
+[23:34:33 UTC] [INFO] # System Details: 
+[23:34:33 UTC] [INFO] Debug Mode 		: Disabled
+[23:34:33 UTC] [INFO] Operating System 	: WINNT
+[23:34:33 UTC] [INFO] Software 		: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12
+[23:34:33 UTC] [INFO] MySQL version 		: 10.4.32
+[23:34:33 UTC] [INFO] XML Reader 		: Yes
+[23:34:33 UTC] [INFO] PHP Version 		: 8.2.12
+[23:34:33 UTC] [INFO] PHP Max Input Vars 	: 1000
+[23:34:33 UTC] [INFO] PHP Max Post Size 	: 40M
+[23:34:33 UTC] [INFO] PHP Extension GD 	: No
+[23:34:33 UTC] [INFO] PHP Max Execution Time 	: 300
+[23:34:33 UTC] [INFO] Max Upload Size 	: 40 MB
+[23:34:33 UTC] [INFO] Memory Limit 		: Current memory limit 40M. We recommend setting memory to at least 64M.
+[23:34:33 UTC] [INFO] Timezone 		: 0
+[23:34:33 UTC] [INFO] 
+-----
+
+[23:34:33 UTC] [INFO] Importing Started! - 23:34:33 UTC
+[23:34:33 UTC] [INFO] ---
+
+[23:34:33 UTC] [INFO] WHY IMPORT PROCESS CAN FAIL? READ THIS - 
+[23:34:33 UTC] [INFO] https://wpastra.com/docs/?p=1314&utm_source=demo-import-panel&utm_campaign=import-error&utm_medium=wp-dashboard
+
+[23:34:33 UTC] [INFO] ---
+
+[23:34:33 UTC] [SUCCESS] Import process start flag set successfully | Context: {"template_type":"classic"}
+[23:34:34 UTC] [INFO] Checking if plugin directory clearing is needed
+[23:34:54 UTC] [INFO] Image subsizes deferral enabled for import
+[23:34:55 UTC] [SUCCESS] Plugin Activated | Context: {"success":true,"status":"activated","message":"Plugin Activated"}
+[23:34:58 UTC] [INFO] Image subsizes deferral enabled for import
+[23:34:58 UTC] [INFO] All required plugins verified successfully.
+[23:34:59 UTC] [INFO] Image subsizes deferral enabled for import
+[23:34:59 UTC] [FATAL] There was an error on website: Uncaught Error - method_exists(): Argument #1 ($object_or_class) must be of type object|string, array given | Context: {"error_type":"Uncaught Error","message":"method_exists(): Argument #1 ($object_or_class) must be of type object|string, array given","file":"C:\\xampp\\htdocs\\wordpress\\wp-content\\plugins\\astra-sites\\inc\\lib\\starter-templates-importer\\importer\\helpers\\wp-background-process-astra.php","line":39,"trace":"#0 C:\\xampp\\htdocs\\wordpress\\wp-content\\plugins\\astra-sites\\inc\\lib\\starter-templates-importer\\importer\\helpers\\wp-background-process-astra.php(39): method_exists(Array, 'import')\n#1 C:\\xampp\\htdocs\\wordpress\\wp-content\\plugins\\astra-sites\\inc\\lib\\starter-templates-importer\\importer\\helpers\\wp-background-process.php(321): WP_Background_Process_Astra->task(Array)\n#2 C:\\xampp\\htdocs\\wordpress\\wp-content\\plugins\\astra-sites\\inc\\lib\\starter-templates-importer\\importer\\helpers\\wp-background-process.php(468): WP_Background_Process->handle()\n#3 C:\\xampp\\htdocs\\wordpress\\wp-includes\\class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()\n#4 C:\\xampp\\htdocs\\wordpress\\wp-includes\\class-wp-hook.php(365): WP_Hook->apply_filters('', Array)\n#5 C:\\xampp\\htdocs\\wordpress\\wp-includes\\plugin.php(570): WP_Hook->do_action(Array)\n#6 C:\\xampp\\htdocs\\wordpress\\wp-cron.php(191): do_action_ref_array('wp_image_proces...', Array)\n#7 {main}"}
+[23:35:00 UTC] [INFO] Image subsizes deferral enabled for import
+[23:35:01 UTC] [INFO] Image subsizes deferral enabled for import
+[23:35:01 UTC] [INFO] ---
+
+[23:35:01 UTC] [INFO] Starting backup of existing settings
+[23:35:01 UTC] [INFO] Backing up existing settings
+[23:35:01 UTC] [INFO] Starting backup of site settings.
+[23:35:01 UTC] [INFO] Backup Settings - Backup file path: C:\xampp\htdocs\wordpress/wp-content/uploads/st-importer/astra-sites-backup-24-Mar-2026-11-35-01.json | Context: {"file_name":"astra-sites-backup-24-Mar-2026-11-35-01.json","settings_count":2363}
+[23:35:01 UTC] [SUCCESS] Backup Settings - Settings backup created successfully at C:\xampp\htdocs\wordpress/wp-content/uploads/st-importer/astra-sites-backup-24-Mar-2026-11-35-01.json | Context: {"file_path":"C:\\xampp\\htdocs\\wordpress\/wp-content\/uploads\/st-importer\/astra-sites-backup-24-Mar-2026-11-35-01.json","settings_count":2363}
+[23:35:01 UTC] [SUCCESS] Backup completed successfully | Context: {"backup_file":"C:\\xampp\\htdocs\\wordpress\/wp-content\/uploads\/st-importer\/astra-sites-backup-24-Mar-2026-11-35-01.json"}
+[23:35:01 UTC] [SUCCESS] File generated at C:\xampp\htdocs\wordpress/wp-content/uploads/st-importer/astra-sites-backup-24-Mar-2026-11-35-01.json
+[23:35:02 UTC] [INFO] Image subsizes deferral enabled for import
+[23:35:02 UTC] [INFO] ---
+
+[23:35:02 UTC] [INFO] Starting reset customizer data
+[23:35:02 UTC] [INFO] Resetting customizer data | Context: {"settings_count":2363}
+[23:35:02 UTC] [INFO] Reset Customizer Data - Starting reset of customizer settings.
+[23:35:02 UTC] [INFO] Reset Customizer Data - Retrieved customizer data with 2363 settings entries. | Context: {"settings_count":2363}
+[23:35:02 UTC] [SUCCESS] Reset Customizer Data - Customizer settings successfully reset. Deleted 2363 settings entries. | Context: {"settings_count":2363,"option_name":"astra-settings"}
+[23:35:02 UTC] [SUCCESS] Deleted Customizer Settings!
+[23:35:03 UTC] [INFO] Image subsizes deferral enabled for import
+[23:35:04 UTC] [INFO] ---
+
+[23:35:04 UTC] [INFO] Starting reset site options
+[23:35:04 UTC] [INFO] Resetting site options | Context: {"options_count":62}
+[23:35:04 UTC] [INFO] Reset Site Options - Starting reset of 62 site options. | Context: {"total_options":62}
+[23:35:04 UTC] [SUCCESS] Reset Site Options - Site options reset completed. Deleted: 40, Failed or not found: 22 | Context: {"total_options":62,"deleted_count":40,"failed_count":22,"option_keys":["woocommerce_product_attributes","woocommerce_product_cat_list","woocommerce_product_cat","custom_logo","nav_menu_locations","show_on_front","page_on_front","page_for_posts","_fl_builder_enabled_icons","_fl_builder_enabled_modules","_fl_builder_post_types","_fl_builder_color_presets","_fl_builder_services","_fl_builder_settings","_fl_builder_user_access","_fl_builder_enabled_templates","elementor_container_width","elementor_cpt_support","elementor_css_print_method","elementor_default_generic_fonts","elementor_disable_color_schemes","elementor_disable_typography_schemes","elementor_editor_break_lines","elementor_exclude_user_roles","elementor_global_image_lightbox","elementor_page_title_selector","elementor_scheme_color","elementor_scheme_color-picker]","elementor_scheme_typography","elementor_space_between_widgets","elementor_stretched_section_container","elementor_load_fa4_shim","elementor_active_kit","elementor_experiment-container","elementor_install_history","woocommerce_shop_page_title","woocommerce_cart_page_title","woocommerce_checkout_page_title","woocommerce_myaccount_page_title","woocommerce_edit_address_page_title","woocommerce_view_order_page_title","woocommerce_change_password_page_title","woocommerce_logout_page_title","woocommerce_enable_guest_checkout","woocommerce_enable_checkout_login_reminder","woocommerce_enable_signup_and_login_from_checkout","woocommerce_enable_myaccount_registration","woocommerce_registration_generate_username","edd_settings","wpforms_settings","learndash_settings_theme_ld30","learndash_settings_courses_themes","srfm_general_settings_options","get_default_dynamic_block_option","srfm_default_dynamic_block_option","srfm_email_summary_settings_options","srfm_security_settings_options","cfvsw_global","cfvsw_shop","cfvsw_style","astra-color-palettes","astra-typography-presets"]}
+[23:35:04 UTC] [SUCCESS] Deleted Site Options!
+[23:35:05 UTC] [INFO] Image subsizes deferral enabled for import
+[23:35:05 UTC] [INFO] ---
+
+[23:35:05 UTC] [INFO] Starting reset widgets data
+[23:35:05 UTC] [INFO] Resetting widgets data | Context: {"widgets_count":11}
+[23:35:05 UTC] [INFO] Reset Widgets Data - Starting reset of widgets data.
+[23:35:05 UTC] [INFO] Reset Widgets Data - Retrieved 15 widgets from 11 sidebars. | Context: {"total_widgets":15,"total_sidebars":11}
+[23:35:05 UTC] [SUCCESS] Reset Widgets Data - Widgets reset completed. Moved 15 widgets to inactive, removed 15 from sidebars. | Context: {"total_widgets":15,"moved_to_inactive":15,"removed_from_sidebars":15}
+[23:35:05 UTC] [SUCCESS] Deleted Widgets!
+[23:35:06 UTC] [INFO] Image subsizes deferral enabled for import
+[23:35:06 UTC] [INFO] ---
+
+[23:35:06 UTC] [INFO] Starting reset terms and forms
+[23:35:06 UTC] [INFO] Reset Terms and Forms - Starting reset of terms and forms.
+[23:35:06 UTC] [INFO] Reset Terms and Forms - Retrieved 5 terms for deletion. | Context: {"total_terms":5}
+[23:35:06 UTC] [SUCCESS] Reset Terms and Forms - Term deletion completed. Deleted 5 of 5 terms. | Context: {"total_terms":5,"deleted_count":5,"failed_count":0,"term_taxonomies":{"elementor_library_type":2,"nav_menu":3}}
+[23:35:06 UTC] [WARNING] Reset Terms and Forms - No forms found for deletion.
+[23:35:07 UTC] [INFO] Image subsizes deferral enabled for import
+[23:35:08 UTC] [INFO] Image subsizes deferral enabled for import
+[23:35:08 UTC] [INFO] Image subsizes deferral enabled for import
+[23:35:08 UTC] [INFO] Getting deleted post IDs
+[23:35:08 UTC] [SUCCESS] ["18","1045","1110","1111","1113","1118","1119","1209","1238","1239","1240","1248","1282","1327","1383","1391","1407","1460","1461","1462","1463","19","21","129","685","724","725","726","727","1085","1399","1439","1440","1441","1442","1443","1444","1445","1446","1464","25","1664","2513","2608"] | Context: ["18","1045","1110","1111","1113","1118","1119","1209","1238","1239","1240","1248","1282","1327","1383","1391","1407","1460","1461","1462","1463","19","21","129","685","724","725","726","727","1085","1399","1439","1440","1441","1442","1443","1444","1445","1446","1464","25","1664","2513","2608"]
+[23:35:09 UTC] [INFO] Image subsizes deferral enabled for import
+[23:35:09 UTC] [INFO] ---
+
+[23:35:09 UTC] [INFO] Starting reset posts operation
+[23:35:09 UTC] [INFO] Reset Posts - Starting post deletion process.
+[23:35:09 UTC] [INFO] Reset Posts - Retrieved 10 posts for deletion. | Context: {"total_posts":10}
+[23:35:09 UTC] [SUCCESS] Reset Posts - Post deletion completed. Deleted 10 of 10 posts. | Context: {"total_posts":10,"deleted_count":10,"post_types":{"attachment":10}}
+[23:35:10 UTC] [INFO] Image subsizes deferral enabled for import
+[23:35:10 UTC] [INFO] ---
+
+[23:35:10 UTC] [INFO] Starting reset posts operation
+[23:35:10 UTC] [INFO] Reset Posts - Starting post deletion process.
+[23:35:10 UTC] [INFO] Reset Posts - Retrieved 10 posts for deletion. | Context: {"total_posts":10}
+[23:35:11 UTC] [SUCCESS] Reset Posts - Post deletion completed. Deleted 10 of 10 posts. | Context: {"total_posts":10,"deleted_count":10,"post_types":{"attachment":10}}
+[23:35:12 UTC] [INFO] Image subsizes deferral enabled for import
+[23:35:12 UTC] [INFO] ---
+
+[23:35:12 UTC] [INFO] Starting reset posts operation
+[23:35:12 UTC] [INFO] Reset Posts - Starting post deletion process.
+[23:35:12 UTC] [INFO] Reset Posts - Retrieved 10 posts for deletion. | Context: {"total_posts":10}
+[23:35:12 UTC] [SUCCESS] Reset Posts - Post deletion completed. Deleted 7 of 10 posts. | Context: {"total_posts":10,"deleted_count":7,"post_types":{"page":3,"custom_css":2,"nav_menu_item":4,"elementor-hf":1}}
+[23:35:13 UTC] [INFO] Image subsizes deferral enabled for import
+[23:35:13 UTC] [INFO] ---
+
+[23:35:13 UTC] [INFO] Starting reset posts operation
+[23:35:13 UTC] [INFO] Reset Posts - Starting post deletion process.
+[23:35:13 UTC] [INFO] Reset Posts - Retrieved 10 posts for deletion. | Context: {"total_posts":10}
+[23:35:14 UTC] [SUCCESS] Reset Posts - Post deletion completed. Deleted 10 of 10 posts. | Context: {"total_posts":10,"deleted_count":10,"post_types":{"elementor_library":1,"nav_menu_item":8,"attachment":1}}
+[23:35:14 UTC] [INFO] Image subsizes deferral enabled for import
+[23:35:15 UTC] [INFO] ---
+
+[23:35:15 UTC] [INFO] Starting reset posts operation
+[23:35:15 UTC] [INFO] Reset Posts - Starting post deletion process.
+[23:35:15 UTC] [INFO] Reset Posts - Retrieved 4 posts for deletion. | Context: {"total_posts":4}
+[23:35:15 UTC] [SUCCESS] Reset Posts - Post deletion completed. Deleted 4 of 4 posts. | Context: {"total_posts":4,"deleted_count":4,"post_types":{"page":2,"wp_global_styles":1,"sureforms_form":1}}
+[23:35:16 UTC] [INFO] Image subsizes deferral enabled for import
+[23:35:16 UTC] [INFO] ---
+
+[23:35:16 UTC] [INFO] Starting LatePoint import process
+[23:35:16 UTC] [INFO] info | Context: {"file_url":"https:\/\/websitedemos.net\/wp-content\/uploads\/astra-sites\/1514\/latepoint.json","timeout_seconds":300}
+[23:35:16 UTC] [INFO] success | Context: {"file_url":"https:\/\/websitedemos.net\/wp-content\/uploads\/astra-sites\/1514\/latepoint.json","file_size":67980,"uploaded_file":"C:\\xampp\\htdocs\\wordpress\/wp-content\/uploads\/2026\/03\/latepoint-1.json"}
+[23:35:16 UTC] [SUCCESS] File downloaded successfully from: https://websitedemos.net/wp-content/uploads/astra-sites/1514/latepoint.json
+[23:35:16 UTC] [INFO] Checking if LatePoint is already loaded
+[23:35:16 UTC] [INFO] LatePoint is already loaded and ready
+[23:35:17 UTC] [SUCCESS] LatePoint data imported successfully
+[23:35:17 UTC] [SUCCESS] Imported from https://websitedemos.net/wp-content/uploads/astra-sites/1514/latepoint.json
+[23:35:18 UTC] [INFO] Image subsizes deferral enabled for import
+[23:35:18 UTC] [INFO] ---
+
+[23:35:18 UTC] [INFO] Starting WP Forms import process
+[23:35:18 UTC] [INFO] info | Context: {"file_url":"https:\/\/websitedemos.net\/wp-content\/uploads\/astra-sites\/1514\/wpforms.json","timeout_seconds":300}
+[23:35:19 UTC] [INFO] success | Context: {"file_url":"https:\/\/websitedemos.net\/wp-content\/uploads\/astra-sites\/1514\/wpforms.json","file_size":1835,"uploaded_file":"C:\\xampp\\htdocs\\wordpress\/wp-content\/uploads\/2026\/03\/wpforms.json"}
+[23:35:19 UTC] [SUCCESS] File downloaded successfully from: https://websitedemos.net/wp-content/uploads/astra-sites/1514/wpforms.json
+[23:35:19 UTC] [INFO] Checking if WPForms is already loaded
+[23:35:19 UTC] [INFO] WPForms is already loaded and ready
+[23:35:19 UTC] [SUCCESS] Successfully inserted WP Form ID 2611 - Simple Contact Form
+[23:35:19 UTC] [INFO] WPForms ID mappings saved: 1 mappings
+[23:35:19 UTC] [SUCCESS] WP Forms Imported. | Context: {"message":"WP Forms Imported.","mapping":{"498":2611}}
+[23:35:20 UTC] [INFO] Image subsizes deferral enabled for import
+[23:35:20 UTC] [INFO] ---
+
+[23:35:20 UTC] [INFO] Starting import customizer settings
+[23:35:20 UTC] [INFO] Importing customizer settings | Context: {"settings_count":0}
+[23:35:20 UTC] [INFO] Fetched customizer data from site data | Context: {"settings_count":2}
+[23:35:20 UTC] [INFO] Starting customizer settings import | Context: {"settings_count":2}
+[23:35:20 UTC] [INFO] Validating customizer data keys | Context: {"keys":["astra-settings","custom-css"]}
+[23:35:20 UTC] [INFO] Old customizer data backed up
+[23:35:20 UTC] [SUCCESS] Astra theme settings updated | Context: {"option_key":"astra-settings"}
+[23:35:20 UTC] [SUCCESS] Custom CSS updated | Context: {"option_key":"custom-css"}
+[23:35:20 UTC] [SUCCESS] Customizer settings import completed successfully
+[23:35:20 UTC] [SUCCESS] Customizer settings imported successfully
+[23:35:21 UTC] [INFO] Image subsizes deferral enabled for import
+[23:35:22 UTC] [INFO] Image subsizes deferral enabled for import
+[23:35:22 UTC] [INFO] ---
+
+[23:35:22 UTC] [INFO] Starting XML preparation process
+[23:35:22 UTC] [INFO] Starting XML data preparation | Context: {"wxr_url":"https:\/\/websitedemos.net\/wp-content\/uploads\/astra-sites\/1514\/wxr.xml"}
+[23:35:22 UTC] [INFO] info | Context: {"url":"https:\/\/websitedemos.net\/wp-content\/uploads\/astra-sites\/1514\/wxr.xml","host":"websitedemos.net"}
+[23:35:22 UTC] [INFO] WXR URL validation passed
+[23:35:22 UTC] [INFO] Starting XML file download | Context: {"url":"https:\/\/websitedemos.net\/wp-content\/uploads\/astra-sites\/1514\/wxr.xml"}
+[23:35:22 UTC] [INFO] info | Context: {"file_url":"https:\/\/websitedemos.net\/wp-content\/uploads\/astra-sites\/1514\/wxr.xml","timeout_seconds":300}
+[23:35:24 UTC] [INFO] success | Context: {"file_url":"https:\/\/websitedemos.net\/wp-content\/uploads\/astra-sites\/1514\/wxr.xml","file_size":29989213,"uploaded_file":"C:\\xampp\\htdocs\\wordpress\/wp-content\/uploads\/2026\/03\/wxr.xml"}
+[23:35:24 UTC] [SUCCESS] XML file downloaded successfully | Context: {"file_path":"C:\\xampp\\htdocs\\wordpress\/wp-content\/uploads\/2026\/03\/wxr.xml"}
+[23:35:24 UTC] [INFO] Inserting XML file as attachment | Context: {"filename":"wxr.xml"}
+[23:35:24 UTC] [SUCCESS] XML attachment created | Context: {"post_id":2614}
+[23:35:24 UTC] [INFO] Generating attachment metadata | Context: {"post_id":2614}
+[23:35:24 UTC] [INFO] Parsing XML data from file | Context: {"post_id":2614}
+[23:35:24 UTC] [INFO] info | Context: {"xml_file_path":"C:\\xampp\\htdocs\\wordpress\/wp-content\/uploads\/2026\/03\/wxr.xml","xml_post_id":2614}
+[23:35:25 UTC] [INFO] success | Context: {"xml_file_path":"C:\\xampp\\htdocs\\wordpress\/wp-content\/uploads\/2026\/03\/wxr.xml","post_count":349,"media_count":48,"author_count":4,"comment_count":0,"term_count":113}
+[23:35:25 UTC] [SUCCESS] XML data preparation completed successfully | Context: {"post_id":2614,"has_data":true}
+[23:35:25 UTC] [INFO] Image subsizes deferral enabled for import
+[23:35:26 UTC] [INFO] info | Context: {"xml_url_provided":false}
+[23:35:26 UTC] [INFO] info | Context: {"xml_url":"C:\\xampp\\htdocs\\wordpress\/wp-content\/uploads\/2026\/03\/wxr.xml","file_size":29989213}
+[23:35:45 UTC] [INFO] success | Context: {"post_id":436,"post_type":"nav_menu_item","original_id":436,"post_title":""}
+[23:35:45 UTC] [INFO] success | Context: {"post_id":437,"post_type":"nav_menu_item","original_id":437,"post_title":""}
+[23:35:45 UTC] [INFO] success | Context: {"post_id":438,"post_type":"nav_menu_item","original_id":438,"post_title":""}
+[23:35:45 UTC] [INFO] success | Context: {"post_id":439,"post_type":"nav_menu_item","original_id":439,"post_title":""}
+[23:35:45 UTC] [INFO] success | Context: {"post_id":440,"post_type":"nav_menu_item","original_id":440,"post_title":""}
+[23:35:45 UTC] [INFO] success | Context: {"post_id":441,"post_type":"nav_menu_item","original_id":441,"post_title":""}
+[23:35:45 UTC] [INFO] success | Context: {"post_id":442,"post_type":"nav_menu_item","original_id":442,"post_title":""}
+[23:35:45 UTC] [INFO] success | Context: {"post_id":443,"post_type":"elementor_library","original_id":443,"post_title":"Default Kit"}
+[23:35:45 UTC] [INFO] success | Context: {"post_id":533,"post_type":"custom_css","original_id":533,"post_title":"astra"}
+[23:35:45 UTC] [INFO] success | Context: {"post_id":589,"post_type":"nav_menu_item","original_id":589,"post_title":""}
+[23:35:45 UTC] [INFO] success | Context: {"post_id":590,"post_type":"nav_menu_item","original_id":590,"post_title":"Personalized nutrition plans"}
+[23:35:45 UTC] [INFO] success | Context: {"post_id":592,"post_type":"nav_menu_item","original_id":592,"post_title":"Health and wellness coaching"}
+[23:35:50 UTC] [INFO] success | Context: {"post_id":2620,"post_type":"post","original_id":1,"post_title":"Hello world!"}
+[23:35:50 UTC] [INFO] success | Context: {"post_id":17,"post_type":"page","original_id":17,"post_title":"Home"}
+[23:35:50 UTC] [INFO] success | Context: {"post_id":25,"post_type":"page","original_id":25,"post_title":"About"}
+[23:35:50 UTC] [INFO] success | Context: {"post_id":32,"post_type":"page","original_id":32,"post_title":"Contact"}
+[23:35:50 UTC] [INFO] success | Context: {"post_id":45,"post_type":"page","original_id":45,"post_title":"Services"}
+[23:35:50 UTC] [INFO] success | Context: {"post_id":434,"post_type":"page","original_id":434,"post_title":"Appointment"}
+[23:35:50 UTC] [INFO] success | Context: {"post_id":593,"post_type":"nav_menu_item","original_id":593,"post_title":"Expand your spiritual knowledge"}
+[23:35:50 UTC] [INFO] success | Context: {"post_id":741,"post_type":"wp_global_styles","original_id":741,"post_title":"Custom Styles"}
+[23:35:50 UTC] [INFO] success | Context: {"xml_url":"C:\\xampp\\htdocs\\wordpress\/wp-content\/uploads\/2026\/03\/wxr.xml"}
+[23:35:51 UTC] [INFO] Image subsizes deferral enabled for import
+[23:35:52 UTC] [INFO] ---
+
+[23:35:52 UTC] [INFO] Starting import options
+[23:35:52 UTC] [INFO] Importing site options | Context: {"options":[]}
+[23:35:52 UTC] [INFO] Starting site options import | Context: {"options_count":62}
+[23:35:52 UTC] [INFO] Old site options backed up
+[23:35:52 UTC] [INFO] Processing option | Context: {"option_name":"woocommerce_product_attributes"}
+[23:35:52 UTC] [INFO] Updating standard option | Context: {"option_name":"woocommerce_product_attributes"}
+[23:35:52 UTC] [INFO] Processing option | Context: {"option_name":"woocommerce_product_cat_list"}
+[23:35:52 UTC] [INFO] Updating standard option | Context: {"option_name":"woocommerce_product_cat_list"}
+[23:35:52 UTC] [INFO] Processing option | Context: {"option_name":"woocommerce_product_cat"}
+[23:35:52 UTC] [INFO] Updating standard option | Context: {"option_name":"woocommerce_product_cat"}
+[23:35:52 UTC] [INFO] Processing option | Context: {"option_name":"custom_logo"}
+[23:35:52 UTC] [INFO] Importing custom logo | Context: {"logo_id":"https:\/\/websitedemos.net\/wellness-coach-02\/wp-content\/uploads\/sites\/1514\/2025\/02\/header-logo.svg"}
+[23:35:52 UTC] [INFO] info | Context: {"url":"https:\/\/websitedemos.net\/wellness-coach-02\/wp-content\/uploads\/sites\/1514\/2025\/02\/header-logo.svg"}
+[23:35:52 UTC] [INFO] info | Context: {"url":"https:\/\/websitedemos.net\/wellness-coach-02\/wp-content\/uploads\/sites\/1514\/2025\/02\/header-logo.svg","sha1":"1a181afa9e175ecc923056911584895cf035bf85"}
+[23:35:52 UTC] [INFO] info | Context: {"url":"https:\/\/websitedemos.net\/wellness-coach-02\/wp-content\/uploads\/sites\/1514\/2025\/02\/header-logo.svg","sha1":"1a181afa9e175ecc923056911584895cf035bf85"}
+[23:35:52 UTC] [INFO] success | Context: {"url":"https:\/\/websitedemos.net\/wellness-coach-02\/wp-content\/uploads\/sites\/1514\/2025\/02\/header-logo.svg","attachment_id":"916","attachment_url":"http:\/\/localhost\/wordpress\/wp-content\/uploads\/2025\/02\/header-logo.svg"}
+[23:35:52 UTC] [INFO] success | Context: {"url":"https:\/\/websitedemos.net\/wellness-coach-02\/wp-content\/uploads\/sites\/1514\/2025\/02\/header-logo.svg","attachment_id":"916"}
+[23:35:52 UTC] [INFO] success | Context: {"url":"https:\/\/websitedemos.net\/wellness-coach-02\/wp-content\/uploads\/sites\/1514\/2025\/02\/header-logo.svg","attachment_id":"916","logo_url":"http:\/\/localhost\/wordpress\/wp-content\/uploads\/2025\/02\/header-logo.svg"}
+[23:35:52 UTC] [INFO] Processing option | Context: {"option_name":"nav_menu_locations"}
+[23:35:52 UTC] [INFO] Setting navigation menu locations | Context: {"menu_count":3}
+[23:35:52 UTC] [INFO] info | Context: {"total_locations":3}
+[23:35:52 UTC] [INFO] info | Context: {"location":"primary","slug":"primary-menu","menu_id":12}
+[23:35:52 UTC] [INFO] info | Context: {"location":"footer_menu","slug":"footer-menu","menu_id":11}
+[23:35:52 UTC] [INFO] info | Context: {"location":"mobile_menu","slug":"primary-menu","menu_id":12}
+[23:35:52 UTC] [INFO] success | Context: {"successful_mappings":3,"failed_locations":[],"total_locations":3}
+[23:35:52 UTC] [INFO] Processing option | Context: {"option_name":"show_on_front"}
+[23:35:52 UTC] [INFO] Updating standard option | Context: {"option_name":"show_on_front"}
+[23:35:52 UTC] [INFO] Processing option | Context: {"option_name":"page_on_front"}
+[23:35:52 UTC] [INFO] Updating page ID option | Context: {"option_name":"page_on_front","option_value":"Home"}
+[23:35:52 UTC] [INFO] info | Context: {"option_name":"page_on_front","option_value":"Home"}
+[23:35:52 UTC] [INFO] success | Context: {"option_name":"page_on_front","page_title":"Home","page_id":17}
+[23:35:52 UTC] [INFO] Processing option | Context: {"option_name":"page_for_posts"}
+[23:35:52 UTC] [INFO] Updating page ID option | Context: {"option_name":"page_for_posts","option_value":""}
+[23:35:52 UTC] [INFO] warning | Context: {"option_name":"page_for_posts"}
+[23:35:52 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"_fl_builder_enabled_icons"}
+[23:35:52 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"_fl_builder_enabled_modules"}
+[23:35:52 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"_fl_builder_post_types"}
+[23:35:52 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"_fl_builder_color_presets"}
+[23:35:52 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"_fl_builder_services"}
+[23:35:52 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"_fl_builder_settings"}
+[23:35:52 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"_fl_builder_user_access"}
+[23:35:52 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"_fl_builder_enabled_templates"}
+[23:35:52 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"elementor_container_width"}
+[23:35:52 UTC] [INFO] Processing option | Context: {"option_name":"elementor_cpt_support"}
+[23:35:52 UTC] [INFO] Updating standard option | Context: {"option_name":"elementor_cpt_support"}
+[23:35:52 UTC] [INFO] Processing option | Context: {"option_name":"elementor_css_print_method"}
+[23:35:52 UTC] [INFO] Updating standard option | Context: {"option_name":"elementor_css_print_method"}
+[23:35:52 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"elementor_default_generic_fonts"}
+[23:35:52 UTC] [INFO] Processing option | Context: {"option_name":"elementor_disable_color_schemes"}
+[23:35:52 UTC] [INFO] Updating standard option | Context: {"option_name":"elementor_disable_color_schemes"}
+[23:35:52 UTC] [INFO] Processing option | Context: {"option_name":"elementor_disable_typography_schemes"}
+[23:35:52 UTC] [INFO] Updating standard option | Context: {"option_name":"elementor_disable_typography_schemes"}
+[23:35:52 UTC] [INFO] Processing option | Context: {"option_name":"elementor_editor_break_lines"}
+[23:35:52 UTC] [INFO] Updating standard option | Context: {"option_name":"elementor_editor_break_lines"}
+[23:35:52 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"elementor_exclude_user_roles"}
+[23:35:52 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"elementor_global_image_lightbox"}
+[23:35:52 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"elementor_page_title_selector"}
+[23:35:52 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"elementor_scheme_color"}
+[23:35:52 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"elementor_scheme_color-picker]"}
+[23:35:52 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"elementor_scheme_typography"}
+[23:35:52 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"elementor_space_between_widgets"}
+[23:35:52 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"elementor_stretched_section_container"}
+[23:35:52 UTC] [INFO] Processing option | Context: {"option_name":"elementor_load_fa4_shim"}
+[23:35:52 UTC] [INFO] Updating standard option | Context: {"option_name":"elementor_load_fa4_shim"}
+[23:35:52 UTC] [INFO] Processing option | Context: {"option_name":"elementor_active_kit"}
+[23:35:52 UTC] [INFO] Setting up Elementor kit
+[23:35:52 UTC] [INFO] Starting Elementor kit setup
+[23:35:52 UTC] [INFO] Querying for Elementor kit posts | Context: {"post_type":"elementor_library"}
+[23:35:52 UTC] [SUCCESS] Elementor active kit set successfully | Context: {"kit_id":443}
+[23:35:52 UTC] [INFO] Processing option | Context: {"option_name":"elementor_experiment-container"}
+[23:35:52 UTC] [INFO] Updating standard option | Context: {"option_name":"elementor_experiment-container"}
+[23:35:52 UTC] [INFO] Processing option | Context: {"option_name":"elementor_install_history"}
+[23:35:52 UTC] [INFO] Updating standard option | Context: {"option_name":"elementor_install_history"}
+[23:35:52 UTC] [INFO] Processing option | Context: {"option_name":"woocommerce_shop_page_title"}
+[23:35:52 UTC] [INFO] Updating standard option | Context: {"option_name":"woocommerce_shop_page_title"}
+[23:35:52 UTC] [INFO] Processing option | Context: {"option_name":"woocommerce_cart_page_title"}
+[23:35:52 UTC] [INFO] Updating standard option | Context: {"option_name":"woocommerce_cart_page_title"}
+[23:35:52 UTC] [INFO] Processing option | Context: {"option_name":"woocommerce_checkout_page_title"}
+[23:35:52 UTC] [INFO] Updating standard option | Context: {"option_name":"woocommerce_checkout_page_title"}
+[23:35:52 UTC] [INFO] Processing option | Context: {"option_name":"woocommerce_myaccount_page_title"}
+[23:35:52 UTC] [INFO] Updating standard option | Context: {"option_name":"woocommerce_myaccount_page_title"}
+[23:35:52 UTC] [INFO] Processing option | Context: {"option_name":"woocommerce_edit_address_page_title"}
+[23:35:52 UTC] [INFO] Updating standard option | Context: {"option_name":"woocommerce_edit_address_page_title"}
+[23:35:52 UTC] [INFO] Processing option | Context: {"option_name":"woocommerce_view_order_page_title"}
+[23:35:52 UTC] [INFO] Updating standard option | Context: {"option_name":"woocommerce_view_order_page_title"}
+[23:35:52 UTC] [INFO] Processing option | Context: {"option_name":"woocommerce_change_password_page_title"}
+[23:35:52 UTC] [INFO] Updating standard option | Context: {"option_name":"woocommerce_change_password_page_title"}
+[23:35:52 UTC] [INFO] Processing option | Context: {"option_name":"woocommerce_logout_page_title"}
+[23:35:52 UTC] [INFO] Updating standard option | Context: {"option_name":"woocommerce_logout_page_title"}
+[23:35:52 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"woocommerce_enable_guest_checkout"}
+[23:35:52 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"woocommerce_enable_checkout_login_reminder"}
+[23:35:52 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"woocommerce_enable_signup_and_login_from_checkout"}
+[23:35:52 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"woocommerce_enable_myaccount_registration"}
+[23:35:52 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"woocommerce_registration_generate_username"}
+[23:35:52 UTC] [INFO] Processing option | Context: {"option_name":"edd_settings"}
+[23:35:52 UTC] [INFO] Updating standard option | Context: {"option_name":"edd_settings"}
+[23:35:52 UTC] [INFO] Processing option | Context: {"option_name":"wpforms_settings"}
+[23:35:52 UTC] [INFO] Updating standard option | Context: {"option_name":"wpforms_settings"}
+[23:35:52 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"learndash_settings_theme_ld30"}
+[23:35:52 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"learndash_settings_courses_themes"}
+[23:35:52 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"srfm_general_settings_options"}
+[23:35:52 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"get_default_dynamic_block_option"}
+[23:35:52 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"srfm_default_dynamic_block_option"}
+[23:35:52 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"srfm_email_summary_settings_options"}
+[23:35:52 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"srfm_security_settings_options"}
+[23:35:52 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"cfvsw_global"}
+[23:35:52 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"cfvsw_shop"}
+[23:35:52 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"cfvsw_style"}
+[23:35:52 UTC] [INFO] Processing option | Context: {"option_name":"astra-color-palettes"}
+[23:35:52 UTC] [INFO] Updating standard option | Context: {"option_name":"astra-color-palettes"}
+[23:35:52 UTC] [INFO] Processing option | Context: {"option_name":"astra-typography-presets"}
+[23:35:52 UTC] [INFO] Updating standard option | Context: {"option_name":"astra-typography-presets"}
+[23:35:52 UTC] [INFO] Running st_importer_import_site_options action
+[23:35:52 UTC] [INFO] Processing site options import - Total options: 62
+[23:35:52 UTC] [INFO] Updated option: woocommerce_product_attributes
+[23:35:52 UTC] [INFO] Updated option: woocommerce_product_cat_list
+[23:35:52 UTC] [INFO] Processing WooCommerce product categories - Total: 0
+[23:35:52 UTC] [SUCCESS] WooCommerce product categories processed successfully
+[23:35:52 UTC] [INFO] Inserting custom logo from URL: https://websitedemos.net/wellness-coach-02/wp-content/uploads/sites/1514/2025/02/header-logo.svg
+[23:35:52 UTC] [INFO] Starting image import for URL: https://websitedemos.net/wellness-coach-02/wp-content/uploads/sites/1514/2025/02/header-logo.svg
+[23:35:52 UTC] [INFO] Image already exists in media library (ID: 916), skipping download
+[23:35:52 UTC] [SUCCESS] Custom logo set successfully - ID: 916
+[23:35:52 UTC] [INFO] Setting nav menu locations - Total menus: 3
+[23:35:52 UTC] [INFO] Menu location 'primary' set to term ID: 12
+[23:35:52 UTC] [INFO] Menu location 'footer_menu' set to term ID: 11
+[23:35:52 UTC] [INFO] Menu location 'mobile_menu' set to term ID: 12
+[23:35:52 UTC] [SUCCESS] Nav menu locations updated successfully
+[23:35:52 UTC] [INFO] Updated option: show_on_front | Context: "page"
+[23:35:52 UTC] [INFO] Updating page ID for option: page_on_front with value: Home
+[23:35:52 UTC] [INFO] Page ID updated for page_on_front: 17
+[23:35:52 UTC] [INFO] Updating page ID for option: page_for_posts with value: 
+[23:35:52 UTC] [INFO] Updated option: elementor_cpt_support | Context: ["post","page"]
+[23:35:52 UTC] [INFO] Updated option: elementor_css_print_method | Context: "external"
+[23:35:52 UTC] [INFO] Updated option: elementor_disable_color_schemes | Context: "yes"
+[23:35:52 UTC] [INFO] Updated option: elementor_disable_typography_schemes | Context: "yes"
+[23:35:52 UTC] [INFO] Updated option: elementor_editor_break_lines
+[23:35:52 UTC] [INFO] Updated option: elementor_load_fa4_shim
+[23:35:52 UTC] [INFO] Searching for Elementor kit to set as active
+[23:35:52 UTC] [INFO] Elementor active kit set to ID: 443
+[23:35:52 UTC] [INFO] Updated option: elementor_experiment-container | Context: "default"
+[23:35:52 UTC] [INFO] Updated option: elementor_install_history | Context: {"3.24.2":1738733733,"3.28.1":1742882016,"3.28.3":1745301428,"3.29.1":1748925132,"3.30.2":1753184663,"3.30.3":1753869004,"3.31.1":1754577117,"3.31.2":1756195789,"3.32.2":1758697821}
+[23:35:52 UTC] [INFO] Updating WooCommerce page ID for option: woocommerce_shop_page_title with value: 
+[23:35:52 UTC] [INFO] Updating page ID for option: woocommerce_shop_page_id with value: 
+[23:35:52 UTC] [INFO] Updating WooCommerce page ID for option: woocommerce_cart_page_title with value: 
+[23:35:52 UTC] [INFO] Updating page ID for option: woocommerce_cart_page_id with value: 
+[23:35:52 UTC] [INFO] Updating WooCommerce page ID for option: woocommerce_checkout_page_title with value: 
+[23:35:52 UTC] [INFO] Updating page ID for option: woocommerce_checkout_page_id with value: 
+[23:35:52 UTC] [INFO] Updating WooCommerce page ID for option: woocommerce_myaccount_page_title with value: 
+[23:35:52 UTC] [INFO] Updating page ID for option: woocommerce_myaccount_page_id with value: 
+[23:35:52 UTC] [INFO] Updating WooCommerce page ID for option: woocommerce_edit_address_page_title with value: 
+[23:35:52 UTC] [INFO] Updating page ID for option: woocommerce_edit_address_page_id with value: 
+[23:35:52 UTC] [INFO] Updating WooCommerce page ID for option: woocommerce_view_order_page_title with value: 
+[23:35:52 UTC] [INFO] Updating page ID for option: woocommerce_view_order_page_id with value: 
+[23:35:52 UTC] [INFO] Updating WooCommerce page ID for option: woocommerce_change_password_page_title with value: 
+[23:35:52 UTC] [INFO] Updating page ID for option: woocommerce_change_password_page_id with value: 
+[23:35:52 UTC] [INFO] Updating WooCommerce page ID for option: woocommerce_logout_page_title with value: 
+[23:35:52 UTC] [INFO] Updating page ID for option: woocommerce_logout_page_id with value: 
+[23:35:52 UTC] [INFO] Updated option: edd_settings | Context: {"disable_styles":true,"stripe_elements_mode":"payment-elements"}
+[23:35:52 UTC] [INFO] Updated option: wpforms_settings | Context: {"modern-markup":"1","modern-markup-is-set":true,"modern-markup-hide-setting":true,"lite-connect-enabled":false,"disable-css":"1","global-assets":false,"gdpr":false,"stripe-webhooks-communication":"rest","stripe-card-mode":"payment"}
+[23:35:52 UTC] [INFO] Updated option: astra-color-palettes | Context: {"currentPalette":"palette_1","palettes":{"palette_1":["#5c8607","#70a309","#343f1e","#343f1e","#e3e9d8","#fdfaf1","rgba(53,64,31,0.24)","#343f1e","#050505"],"palette_2":["#54B435","#379237","#0F172A","#2F3B40","#EDFBE2","#FFFFFF","#D5EAD8","#0C1406","#222222"],"palette_3":["#dd183b","#cc1939","#ffffff","#fffefe","#151515","#000000","#fefefe","#5d5d5d","#222222"],"palette_4":["#0085FF","#0177E3","#FFFFFF","#E7F6FF","#212A37","#0F172A","#4F5B62","#070614","#222222"]},"presets":{"Oak":["#0067FF","#005EE9","#0F172A","#364151","#FFFFFF","#E7F6FF","#070614","#D1DAE5","#222222"],"Viola":["#6528F7","#5511F8","#0F172A","#454F5E","#FFFFFF","#F2F0FE","#0D0614","#D8D8F5","#222222"],"Cedar":["#DD183B","#CC1939","#0F172A","#3A3A3A","#FFFFFF","#FFEDE6","#140609","#FFD1BF","#222222"],"Willow":["#54B435","#379237","#0F172A","#2F3B40","#FFFFFF","#EDFBE2","#0C1406","#D5EAD8","#222222"],"Lily":["#DCA54A","#D09A40","#0F172A","#4A4A4A","#FFFFFF","#FAF5E5","#141004","#F0E6C5","#222222"],"Rose":["#FB5FAB","#EA559D","#0F172A","#454F5E","#FFFFFF","#FCEEF5","#140610","#FAD8E9","#222222"],"Sage":["#1B9C85","#178E79","#0F172A","#454F5E","#FFFFFF","#EDF6EE","#06140C","#D4F3D7","#222222"],"Flare":["#FD9800","#E98C00","#0F172A","#454F5E","#FFFFFF","#FEF9E1","#141006","#F9F0C8","#222222"],"Maple":["#FF6210","#F15808","#1C0D0A","#353535","#FFFFFF","#FEF1E4","#140B06","#E5D7D1","#222222"],"Birch":["#737880","#65696F","#151616","#393C40","#FFFFFF","#F6F6F6","#232529","#F1F0F0","#222222"],"Dark":["#0085FF","#0177E3","#FFFFFF","#E7F6FF","#212A37","#0F172A","#4F5B62","#070614","#222222"]},"flag":true}
+[23:35:52 UTC] [INFO] Updated option: astra-typography-presets
+[23:35:52 UTC] [SUCCESS] Classic templates options import completed successfully
+[23:35:52 UTC] [SUCCESS] Site options import completed successfully | Context: {"processed_count":29,"skipped_count":33,"total_count":62}
+[23:35:52 UTC] [SUCCESS] Site options Imported!
+[23:35:53 UTC] [INFO] Image subsizes deferral enabled for import
+[23:35:53 UTC] [INFO] ---
+
+[23:35:54 UTC] [INFO] Starting import widgets
+[23:35:54 UTC] [INFO] Importing widgets
+[23:35:54 UTC] [INFO] Starting widgets import
+[23:35:54 UTC] [INFO] Processing widget data | Context: {"data_type":"string","widgets_data_type":"string"}
+[23:35:54 UTC] [INFO] Parsing widget data from JSON string
+[23:35:54 UTC] [INFO] Importing widget data via ST_Widget_Importer
+[23:35:54 UTC] [INFO] Starting widget import process
+[23:35:54 UTC] [INFO] Checking available widgets | Context: {"widget_control_count":27}
+[23:35:54 UTC] [INFO] Widget availability check completed | Context: {"available_widget_count":19,"available_widgets":["pages","calendar","archives","media_audio","media_image","media_gallery","media_video","meta","search","text","categories","recent-posts","recent-comments","rss","tag_cloud","nav_menu","custom_html","block","wpforms-widget"]}
+[23:35:54 UTC] [INFO] Loaded widget configuration | Context: {"available_widget_types":19,"sidebar_count":5}
+[23:35:54 UTC] [INFO] Processing sidebars from import data | Context: {"sidebar_count_in_data":5}
+[23:35:54 UTC] [INFO] Processing sidebar: sidebar-1 | Context: {"sidebar_name":"Main Sidebar","widget_count":5,"availability":"available"}
+[23:35:54 UTC] [INFO] Processing widget: block-2 | Context: {"widget_type":"block","instance_id":"2","sidebar_id":"sidebar-1"}
+[23:35:54 UTC] [INFO] Widget data formatted and saved: block | Context: {"widget_type":"block","instance_count":7,"update_result":true}
+[23:35:54 UTC] [SUCCESS] Widget imported successfully: block-7 | Context: {"widget_type":"block","new_instance_id":"block-7","sidebar_id":"sidebar-1","widget_title":"No Title"}
+[23:35:54 UTC] [INFO] Processing widget: block-3 | Context: {"widget_type":"block","instance_id":"3","sidebar_id":"sidebar-1"}
+[23:35:54 UTC] [INFO] Widget data formatted and saved: block | Context: {"widget_type":"block","instance_count":8,"update_result":true}
+[23:35:54 UTC] [SUCCESS] Widget imported successfully: block-8 | Context: {"widget_type":"block","new_instance_id":"block-8","sidebar_id":"sidebar-1","widget_title":"No Title"}
+[23:35:54 UTC] [INFO] Processing widget: block-4 | Context: {"widget_type":"block","instance_id":"4","sidebar_id":"sidebar-1"}
+[23:35:54 UTC] [INFO] Widget data formatted and saved: block | Context: {"widget_type":"block","instance_count":9,"update_result":true}
+[23:35:54 UTC] [SUCCESS] Widget imported successfully: block-9 | Context: {"widget_type":"block","new_instance_id":"block-9","sidebar_id":"sidebar-1","widget_title":"No Title"}
+[23:35:54 UTC] [INFO] Processing widget: block-5 | Context: {"widget_type":"block","instance_id":"5","sidebar_id":"sidebar-1"}
+[23:35:54 UTC] [INFO] Widget data formatted and saved: block | Context: {"widget_type":"block","instance_count":10,"update_result":true}
+[23:35:54 UTC] [SUCCESS] Widget imported successfully: block-10 | Context: {"widget_type":"block","new_instance_id":"block-10","sidebar_id":"sidebar-1","widget_title":"No Title"}
+[23:35:54 UTC] [INFO] Processing widget: block-6 | Context: {"widget_type":"block","instance_id":"6","sidebar_id":"sidebar-1"}
+[23:35:54 UTC] [INFO] Widget data formatted and saved: block | Context: {"widget_type":"block","instance_count":11,"update_result":true}
+[23:35:54 UTC] [SUCCESS] Widget imported successfully: block-11 | Context: {"widget_type":"block","new_instance_id":"block-11","sidebar_id":"sidebar-1","widget_title":"No Title"}
+[23:35:54 UTC] [INFO] Processing sidebar: footer-widget-1 | Context: {"sidebar_name":"Footer Builder Widget 1","widget_count":1,"availability":"available"}
+[23:35:54 UTC] [INFO] Processing widget: block-9 | Context: {"widget_type":"block","instance_id":"9","sidebar_id":"footer-widget-1"}
+[23:35:54 UTC] [INFO] Widget data formatted and saved: block | Context: {"widget_type":"block","instance_count":12,"update_result":true}
+[23:35:54 UTC] [SUCCESS] Widget imported successfully: block-12 | Context: {"widget_type":"block","new_instance_id":"block-12","sidebar_id":"footer-widget-1","widget_title":"No Title"}
+[23:35:54 UTC] [INFO] Processing sidebar: footer-widget-2 | Context: {"sidebar_name":"Footer Bar Section 2","widget_count":2,"availability":"available"}
+[23:35:54 UTC] [INFO] Processing widget: block-11 | Context: {"widget_type":"block","instance_id":"11","sidebar_id":"footer-widget-2"}
+[23:35:54 UTC] [INFO] Widget data formatted and saved: block | Context: {"widget_type":"block","instance_count":13,"update_result":true}
+[23:35:54 UTC] [SUCCESS] Widget imported successfully: block-13 | Context: {"widget_type":"block","new_instance_id":"block-13","sidebar_id":"footer-widget-2","widget_title":"No Title"}
+[23:35:54 UTC] [INFO] Processing widget: block-20 | Context: {"widget_type":"block","instance_id":"20","sidebar_id":"footer-widget-2"}
+[23:35:54 UTC] [INFO] Widget data formatted and saved: block | Context: {"widget_type":"block","instance_count":14,"update_result":true}
+[23:35:54 UTC] [SUCCESS] Widget imported successfully: block-14 | Context: {"widget_type":"block","new_instance_id":"block-14","sidebar_id":"footer-widget-2","widget_title":"No Title"}
+[23:35:54 UTC] [INFO] Processing sidebar: footer-widget-3 | Context: {"sidebar_name":"Footer Builder Widget 3","widget_count":4,"availability":"available"}
+[23:35:54 UTC] [INFO] Processing widget: block-15 | Context: {"widget_type":"block","instance_id":"15","sidebar_id":"footer-widget-3"}
+[23:35:54 UTC] [INFO] Widget data formatted and saved: block | Context: {"widget_type":"block","instance_count":15,"update_result":true}
+[23:35:54 UTC] [SUCCESS] Widget imported successfully: block-15 | Context: {"widget_type":"block","new_instance_id":"block-15","sidebar_id":"footer-widget-3","widget_title":"No Title"}
+[23:35:54 UTC] [INFO] Processing widget: block-22 | Context: {"widget_type":"block","instance_id":"22","sidebar_id":"footer-widget-3"}
+[23:35:54 UTC] [INFO] Widget data formatted and saved: block | Context: {"widget_type":"block","instance_count":16,"update_result":true}
+[23:35:54 UTC] [SUCCESS] Widget imported successfully: block-16 | Context: {"widget_type":"block","new_instance_id":"block-16","sidebar_id":"footer-widget-3","widget_title":"No Title"}
+[23:35:54 UTC] [INFO] Processing widget: block-17 | Context: {"widget_type":"block","instance_id":"17","sidebar_id":"footer-widget-3"}
+[23:35:54 UTC] [INFO] Widget data formatted and saved: block | Context: {"widget_type":"block","instance_count":17,"update_result":true}
+[23:35:54 UTC] [SUCCESS] Widget imported successfully: block-17 | Context: {"widget_type":"block","new_instance_id":"block-17","sidebar_id":"footer-widget-3","widget_title":"No Title"}
+[23:35:54 UTC] [INFO] Processing widget: block-23 | Context: {"widget_type":"block","instance_id":"23","sidebar_id":"footer-widget-3"}
+[23:35:54 UTC] [INFO] Widget data formatted and saved: block | Context: {"widget_type":"block","instance_count":18,"update_result":true}
+[23:35:54 UTC] [SUCCESS] Widget imported successfully: block-18 | Context: {"widget_type":"block","new_instance_id":"block-18","sidebar_id":"footer-widget-3","widget_title":"No Title"}
+[23:35:54 UTC] [INFO] Processing sidebar: footer-widget-4 | Context: {"sidebar_name":"Footer Builder Widget 4","widget_count":2,"availability":"available"}
+[23:35:54 UTC] [INFO] Processing widget: block-25 | Context: {"widget_type":"block","instance_id":"25","sidebar_id":"footer-widget-4"}
+[23:35:54 UTC] [INFO] Widget data formatted and saved: block | Context: {"widget_type":"block","instance_count":19,"update_result":true}
+[23:35:54 UTC] [SUCCESS] Widget imported successfully: block-19 | Context: {"widget_type":"block","new_instance_id":"block-19","sidebar_id":"footer-widget-4","widget_title":"No Title"}
+[23:35:54 UTC] [INFO] Processing widget: nav_menu-3 | Context: {"widget_type":"nav_menu","instance_id":"3","sidebar_id":"footer-widget-4"}
+[23:35:54 UTC] [INFO] Widget data formatted and saved: nav_menu | Context: {"widget_type":"nav_menu","instance_count":4,"update_result":true}
+[23:35:54 UTC] [SUCCESS] Widget imported successfully: nav_menu-3 | Context: {"widget_type":"nav_menu","new_instance_id":"nav_menu-3","sidebar_id":"footer-widget-4","widget_title":"No Title"}
+[23:35:54 UTC] [INFO] Widget import process completed | Context: {"total_sidebars_processed":5,"successful_imports":14,"warnings":0,"errors":0,"total_widgets_processed":14}
+[23:35:54 UTC] [INFO] Retrieving current sidebars and widgets
+[23:35:54 UTC] [INFO] Backing up old widgets data | Context: {"sidebars_count":11}
+[23:35:54 UTC] [SUCCESS] Widgets import completed successfully
+[23:35:54 UTC] [SUCCESS] Widget Imported!
+[23:35:55 UTC] [INFO] Image subsizes deferral enabled for import
+[23:35:55 UTC] [INFO] ---
+
+[23:35:55 UTC] [INFO] Setting site data: site-colors
+[23:35:56 UTC] [INFO] Image subsizes deferral enabled for import
+[23:35:56 UTC] [INFO] ---
+
+[23:35:56 UTC] [INFO] Setting site data: site-typography
+[23:35:57 UTC] [INFO] Image subsizes deferral enabled for import
+[23:35:57 UTC] [INFO] ---
+
+[23:35:57 UTC] [INFO] Starting import end process
+[23:35:57 UTC] [INFO] Finalizing import process
+[23:35:57 UTC] [INFO] Setting permalink structure to post name
+[23:35:57 UTC] [INFO] Executing import complete actions
+[23:35:57 UTC] [INFO] Batch processing started
+[23:35:57 UTC] [INFO] Batch processing queue created | Context: {"total_classes":11,"attachment_count":53,"has_images":true}
+[23:35:58 UTC] [INFO] Batch processing queue dispatched to background
+[23:35:58 UTC] [INFO] Batch Process Started..
+[23:35:58 UTC] [INFO] Starter Templates - Importing Images for Blog name 'LegalService' (1)
+[23:35:59 UTC] [SUCCESS] Import completed successfully!
+[23:36:02 UTC] [INFO] Import process completed. Cleaning up log file option.
